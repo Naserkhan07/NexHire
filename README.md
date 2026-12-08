@@ -21,6 +21,7 @@
 **NexHire** is a self-hosted, zero-dependency Node.js career suite and Chrome companion extension for discovering, scoring, tailoring, and tracking job applications completely on your own machine.
 
 ### Key Features (100% Unlocked)
+- **Multi-Theme Glassmorphic UI:** Switch instantaneously between **Aurora Noir**, **Cyber Emerald**, **Executive Amber**, and **Studio Light** themes.
 - **Unlimited Multi-Portal Job Radar:** Concurrently searches **LinkedIn**, **FreeHire ATS**, **Remotive**, **Arbeitnow**, and **Internshala** with no scan limits or preview caps (supports up to 100 results per run).
 - **Smart Auto-Hunt from Profile:** Generates search queries automatically from your Profile Vault headline and top skills, deduplicates listings, and ranks them by fit score.
 - **4-Dimensional Fit & Scam Auditor:** Scores jobs across Technical Competence, Experience, Behavioral Alignment, and Domain Trajectory while filtering fee/Telegram/WhatsApp scam triggers.

@@ -133,7 +133,36 @@
   const resumeRawPaste = document.getElementById('resumeRawPaste');
   const btnParseResumeText = document.getElementById('btnParseResumeText');
 
-  // AI Settings & Extension Modals
+  // AI Settings, Theme Switcher & Extension Modals
+  const btnCycleTheme = document.getElementById('btnCycleTheme');
+  const themeIcon = document.getElementById('themeIcon');
+  const themeLabel = document.getElementById('themeLabel');
+  const THEMES = [
+    { id: 'aurora', label: 'Aurora', icon: '✨' },
+    { id: 'emerald', label: 'Emerald', icon: '🌿' },
+    { id: 'amber', label: 'Amber', icon: '🔥' },
+    { id: 'daylight', label: 'Light', icon: '☀️' }
+  ];
+
+  function applyTheme(themeId) {
+    const t = THEMES.find(x => x.id === themeId) || THEMES[0];
+    document.documentElement.setAttribute('data-theme', t.id);
+    if (themeIcon) themeIcon.textContent = t.icon;
+    if (themeLabel) themeLabel.textContent = t.label;
+    try { localStorage.setItem('nexhire_theme', t.id); } catch {}
+  }
+
+  applyTheme(localStorage.getItem('nexhire_theme') || 'aurora');
+  if (btnCycleTheme) {
+    btnCycleTheme.addEventListener('click', () => {
+      const cur = document.documentElement.getAttribute('data-theme') || 'aurora';
+      const idx = THEMES.findIndex(x => x.id === cur);
+      const next = THEMES[(idx + 1) % THEMES.length];
+      applyTheme(next.id);
+      showToast(`Theme switched to ${next.icon} ${next.label}`);
+    });
+  }
+
   const btnOpenAiSettings = document.getElementById('btnOpenAiSettings');
   const aiSettingsModal = document.getElementById('aiSettingsModal');
   const btnCloseAiSettings = document.getElementById('btnCloseAiSettings');
@@ -908,9 +937,9 @@
       const st = (r.status || 'applied').toLowerCase();
       tr.innerHTML = `
         <td style="font-family: var(--font-mono); font-size: 11px;">${escapeHtml(r.date)}</td>
-        <td style="font-weight: 600; color: #fff;">${escapeHtml(r.company)}</td>
-        <td><a href="${escapeHtml(r.url || '#')}" target="_blank" style="color: #38bdf8; text-decoration: none;">${escapeHtml(r.role)}</a></td>
-        <td><strong style="color: #34d399; font-family: var(--font-mono);">${escapeHtml(r.score)}</strong></td>
+        <td style="font-weight: 600; color: var(--text-strong);">${escapeHtml(r.company)}</td>
+        <td><a href="${escapeHtml(r.url || '#')}" target="_blank" style="color: var(--accent-cyan); text-decoration: none;">${escapeHtml(r.role)}</a></td>
+        <td><strong style="color: #10b981; font-family: var(--font-mono);">${escapeHtml(r.score)}</strong></td>
         <td>
           <select class="status-select-control">
             <option value="applied" ${st === 'applied' ? 'selected' : ''}>Applied</option>
