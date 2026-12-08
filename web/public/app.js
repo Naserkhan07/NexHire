@@ -227,13 +227,13 @@
       const badge = document.getElementById('settingStatusBadge');
       if (data.hasGeminiKey) {
         badge.textContent = `✓ Gemini key saved (${data.geminiKeyPreview})`;
-        navAiStatus.textContent = `Unlimited • Gemini Ready`;
+        navAiStatus.textContent = `Gemini`;
       } else if (data.aiProvider === 'ollama') {
         badge.textContent = `✓ Ollama (${data.ollamaModel})`;
-        navAiStatus.textContent = `Unlimited • Ollama (${data.ollamaModel})`;
+        navAiStatus.textContent = `Ollama`;
       } else {
         badge.textContent = 'Using built-in templates (optional: add Gemini or Ollama)';
-        navAiStatus.textContent = 'Unlimited • Local Mode';
+        navAiStatus.textContent = 'AI Ready';
       }
     } catch {}
   }
