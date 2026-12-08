@@ -1,0 +1,9 @@
+{
+  "fullName": "Jordan Taylor",
+  "email": "jordan.taylor@example.com",
+  "phone": "+1 (555) 010-2026",
+  "location": "Austin, TX (Remote or Hybrid)",
+  "headline": "Full-Stack & Automation Software Engineer | TypeScript, Python, React, Workflows & APIs",
+  "skills": "TypeScript, JavaScript, Python, React, Node.js, REST APIs, Workflow Automation, SQL, PostgreSQL, Docker, Git, CI/CD, Technical Documentation, UI Design",
+  "achievements": "• Built automated data and workflow pipelines connecting enterprise APIs with full audit traceability.\n• Designed responsive web interfaces and internal dashboards in React and TypeScript for engineering teams.\n• Collaborated directly with cross-functional stakeholders on requirements gathering, testing, and documentation."
+}

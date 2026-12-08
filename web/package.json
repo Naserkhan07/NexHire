@@ -1,0 +1,9 @@
+{
+  "name": "nexhire-studio",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "NexHire - Smart Job Hunter & ATS Resume Studio",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

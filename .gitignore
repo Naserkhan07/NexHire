@@ -1,0 +1,29 @@
+# Secrets & local runtime state
+.env
+.env.*
+!.env.example
+data/settings.json
+data/license_vault.json
+
+# Candidate private profile & application data (keep personal info local!)
+candidate_profile.json
+job_search_tracker.csv
+documents/*.pdf
+documents/*.docx
+!documents/README.md
+cv/*.pdf
+cv/*.aux
+cv/*.log
+cv/*.out
+cv/*.txt
+!cv/main_example.tex
+
+# Build & runtime outputs
+web/public/nexhire-extension.zip
+web/public/ai-job-copilot-extension.zip
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db

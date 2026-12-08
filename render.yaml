@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: nexhire
+    runtime: node
+    plan: free
+    buildCommand: "echo 'Zero-dependency Node.js app'"
+    startCommand: "node web/server.js"
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000

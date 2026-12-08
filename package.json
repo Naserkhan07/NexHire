@@ -1,0 +1,27 @@
+{
+  "name": "nexhire",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "NexHire — Open-Source, 100% Free Local Job Hunter, Multi-Portal Radar, Fit Scorer, ATS Resume Studio & Chrome Companion",
+  "main": "web/server.js",
+  "scripts": {
+    "start": "node web/server.js",
+    "dev": "node web/server.js",
+    "test": "node --test tests/server.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "nexhire",
+    "job-hunter",
+    "job-radar",
+    "ats-resume",
+    "interview-prep",
+    "chrome-extension",
+    "ollama",
+    "gemini"
+  ],
+  "author": "Naserkhan07",
+  "license": "MIT"
+}
